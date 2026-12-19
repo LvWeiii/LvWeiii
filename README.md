@@ -1,16 +1,23 @@
-## Hi there 👋
+# Wei Lv
 
-<!--
-**LvWeiii/LvWeiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an undergraduate student at Shanghai Jiao Tong University, China.
 
-Here are some ideas to get you started:
+My research focuses on the security and protection of large language models and vision-language models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Large Language Model Safety
+- Model Intellectual Property Protection
+- Trustworthy Machine Learning
+- Vision-Language Model Security
+
+## Publications
+
+- **Semantic Protection for CLIP Image Embeddings with Hierarchical Access Control**
+  
+  IEEE VCIP 2026 (Accepted)
+
+## Contact
+
+- Affiliation: Shanghai Jiao Tong University, China
+- Email: Wei_Lv@sjtu.edu.cn
